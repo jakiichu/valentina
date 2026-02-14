@@ -1,8 +1,8 @@
-import React from "react";
+import  {type PropsWithChildren} from "react";
 
 // ===== UI COMPONENTS =====
 
-export function Card({ children }) {
+export function Card({ children }: PropsWithChildren) {
     return (
         <div
             style={{
@@ -18,7 +18,7 @@ export function Card({ children }) {
     );
 }
 
-export function CardContent({ children }) {
+export function CardContent({ children }: PropsWithChildren) {
     return (
         <div
             style={{
@@ -31,7 +31,7 @@ export function CardContent({ children }) {
     );
 }
 
-export function Button({ children, onClick, variant = "primary" }) {
+export function Button({ children, onClick, variant = "primary" }: PropsWithChildren<{ onClick: () => void, variant?: "primary" | "outline" }>) {
     const baseStyle = {
         padding: "12px 24px",
         fontSize: "16px",
